@@ -4,29 +4,53 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Lifafa</title>
-<meta name="description" content="Lifafa turns the payment emails in your own Gmail into a list of payments on your phone.">
+<meta name="description" content="Lifafa is a personal Android app that turns the payment emails in your own Gmail into a list of payments on your phone, with an optional Splitwise connection.">
+<link rel="icon" href="icon.svg">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <main>
+<img class="logo" src="icon.svg" alt="" width="72" height="72">
 <h1>Lifafa</h1>
-<p class="lead">An Android app that turns the payment emails in your own Gmail into a list of payments, on your phone.</p>
+<p class="lead">A personal Android app that turns the payment emails in your own Gmail into a list of payments, on your phone.</p>
+<nav><a href="#splitwise">Splitwise connection</a> <a href="privacy.html">Privacy policy</a> <a href="#contact">Contact</a></nav>
 
 <h2>What it does</h2>
 <ul>
 <li>Reads emails from the banks, cards, wallets and voucher senders that you allow, and from nobody else.</li>
 <li>Shows the payments, balances, card bills and vouchers those emails tell of.</li>
 <li>Opens the statement PDFs that come with them, and checks the payments against them.</li>
-<li>Keeps track of who owes you what when you paid for others.</li>
+<li>Lets you mark which payments were yours and which you made for others, and note each person's share.</li>
 </ul>
 
+<h2 id="splitwise">Connecting to Splitwise</h2>
+<p>This connection is optional and still being built. It is for people who already use Splitwise: when you paid for others, Lifafa can add that expense to your Splitwise account, so you don't type it twice.</p>
+<ol>
+<li><strong>You sign in on Splitwise's own page.</strong> Lifafa never sees your Splitwise password.</li>
+<li><strong>Lifafa loads what it needs to match the expense:</strong> your profile, friends, groups, balances and the expenses in the dates you chose.</li>
+<li><strong>You check a preview</strong> with the title, total, date, group and each person's share.</li>
+<li><strong>Only when you confirm</strong> is that one expense posted.</li>
+</ol>
+<div class="table"><table>
+<caption>What passes between Lifafa and Splitwise</caption>
+<tr><th scope="row">Read</th><td>Your profile, friends, groups, balances and expenses</td></tr>
+<tr><th scope="row">Sent when you confirm</th><td>The expense's title, total, currency, date and time, group, the people in it and their shares</td></tr>
+<tr><th scope="row">Never sent</th><td>Your emails, statements, account or card digits, bank balances and private notes</td></tr>
+<tr><th scope="row">Kept on the phone</th><td>Your sign-in, encrypted, and the numbers that link a payment to its expense</td></tr>
+</table></div>
+<p>Lifafa doesn't post by itself, and doesn't edit or delete expenses on Splitwise. You can disconnect at any time.</p>
+
 <h2>What it asks Google for</h2>
-<p>Permission to read Gmail, and nothing more. It can't send, change or delete an email.</p>
+<p>Permission to read Gmail, and nothing more. It can't send, change or delete an email. This is separate from the Splitwise connection.</p>
 
 <h2>Who it is for</h2>
-<p>Lifafa is a personal project for its maker and people they know. It isn't on any app store and isn't sold.</p>
+<p>Lifafa is a personal, non-commercial project for its maker and people they know. It isn't on any app store, isn't sold and has no ads. It isn't meant for children under 13.</p>
 
-<footer><a href="privacy.html">Privacy policy</a></footer>
+<h2 id="contact">Contact</h2>
+<p>Ask on the <a href="https://github.com/Tarunjain012/lifafa/issues">project's page</a>. It is public, so please leave out anything private.</p>
+
+<footer><p>Lifafa is an independent project. It isn't made, endorsed or sponsored by Splitwise or Google.</p>
+<a href="privacy.html">Privacy policy</a></footer>
 </main>
 </body>
 </html>
